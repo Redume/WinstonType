@@ -21,19 +21,18 @@ WinstonType - минималистичный, легковесный учебн�
 WinstonType/
 ├── public/
 │   └── languages/       # JSON-словари для разных языков
-├── src/
-│   ├── css/
-│   │   ├── style.css    # Основные стили
-│   │   └── themes.css   # Цветовые темы
-│   └── js/
-│       ├── main.js      # Инициализация приложения
-│       ├── typing.js    # Логика печати
-│       ├── stats.js     # Подсчёт WPM и точности
-│       ├── chart.js     # Графики на Canvas
-│       ├── storage.js   # Сохранение результатов
-│       └── languages.js # Загрузка словарей
-├── index.html           # Главная страница
-└── README.md            # Вы здесь
+├── css/
+│   ├── style.css    # Основные стили
+│   └── themes.css   # Цветовые темы
+│── js/
+│   ├── main.js      # Инициализация приложения
+│   ├── typing.js    # Логика печати
+│   ├── stats.js     # Подсчёт WPM и точности
+│   ├── chart.js     # Графики на Canvas
+│   ├── storage.js   # Сохранение результатов
+│   └── languages.js # Загрузка словарей
+├── index.html       # Главная страница
+└── README.md        # Вы здесь
 ```
 
 ### Стек
