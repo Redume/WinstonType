@@ -326,7 +326,6 @@ main {
   place-items: center;
   color: var(--text);
   background: var(--overlay);
-  backdrop-filter: blur(4px);
   font-size: 14px;
   font-weight: 700;
   opacity: 0;
