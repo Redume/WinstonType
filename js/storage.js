@@ -1,7 +1,10 @@
 const KEY = 'results';
 
 export function getResults() {
-  try { return JSON.parse(localStorage.getItem(KEY)); } catch { return []; }
+  try { 
+    const save = JSON.parse(localStorage.getItem(KEY)); 
+    return Array.isArray(save) ? save : [];
+  } catch { return []; }
 }
 
 export function saveResult(result) {

@@ -13,7 +13,7 @@ const errors = document.querySelector('#errors');
 
 const modal = document.querySelector('#result-modal');
 const themeButton = document.querySelector('#theme-toggle');
-let results = getResults() ? getResults : [];
+let results = getResults() ? getResults() : [];
 
 function updateCounters(stats) {
   timer.textContent = stats.remaining
